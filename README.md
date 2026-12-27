@@ -1,2 +1,4 @@
 # smart-tidy
-Zero-dependency Python CLI to organize messy directories and quarantine duplicate files safely. Stdlib-only, dry-run by default.
+
+Find duplicate files by **content** and get them out of the way — without a compiler, a
+GUI, or a single third-party package.
